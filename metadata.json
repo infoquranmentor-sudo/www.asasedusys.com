@@ -1,0 +1,6 @@
+{
+  "name": "ASAS Online Education",
+  "description": "A powerful and balanced online education system built on Aqeedah, Seerah, Akhlaq, and Science.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
